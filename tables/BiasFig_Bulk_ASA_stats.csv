@@ -1,0 +1,4 @@
+"condition","n_shared","delta_asa","p_value","p_adj","sig","cond_fct"
+"Formaldehyde",6918,0,0.214345004873761,0.321517507310641,"ns","Formaldehyde"
+"Methanol",6932,0,0.41580943989604,0.41580943989604,"ns","Methanol"
+"FA_Methanol",6970,0,0.202617646939923,0.321517507310641,"ns","FA_Methanol"

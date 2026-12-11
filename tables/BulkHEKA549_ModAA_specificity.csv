@@ -1,0 +1,9 @@
+"condition","residue","enrichment_score","nterm_localization"
+"Formaldehyde","H",10.6,79.1
+"Formaldehyde","W",2.2,79.1
+"Formaldehyde","F",1.6,79.1
+"Methanol","H",13.6,82.77
+"Methanol","W",1.9,82.77
+"FA_Methanol","H",12.6,79.27
+"FA_Methanol","W",3.6,79.27
+"FA_Methanol","N",1.5,79.27

@@ -1,0 +1,7 @@
+"cell_type","condition","Jaccard","pct_recover","N_unfixed","N_fixed","N_shared","cond_fct"
+"HEK","Formaldehyde",0.958987208228933,98.097936058276,7413,7442,7272,"Formaldehyde"
+"HEK","Methanol",0.959842519685039,98.6645082962363,7413,7521,7314,"Methanol"
+"HEK","FA_Methanol",0.962053571428571,98.8398758937003,7413,7530,7327,"FA_Methanol"
+"A549","Formaldehyde",0.927873883928571,97.7369581190301,6805,7014,6651,"Formaldehyde"
+"A549","Methanol",0.907730330907593,97.1491550330639,6805,7089,6611,"Methanol"
+"A549","FA_Methanol",0.911659807956104,97.6634827332843,6805,7131,6646,"FA_Methanol"
